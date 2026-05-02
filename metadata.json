@@ -1,0 +1,6 @@
+{
+  "name": "RealityCheck",
+  "description": "AI financial fraud detection system that verifies invoice claims against real-world geography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
